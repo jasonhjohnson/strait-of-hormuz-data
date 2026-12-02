@@ -17,28 +17,28 @@
     "aisConcurrentInZoneNote": "Withheld for this reading: the live count of vessels moving ran far above the hours just before it.",
     "aisFirstFixInZone": 0,
     "aisFirstFixNote": "aisConcurrentInZone counts only vessels whose movement was measured against an earlier position. aisFirstFixInZone counts vessels seen in the same window for the first time, which have nothing to compare against yet; they are in neither aisConcurrentInZone nor stranded.",
-    "aisGapCarryoverInZone": 10,
+    "aisGapCarryoverInZone": 8,
     "aisGapCarryoverNote": "aisGapCarryoverInZone counts vessels the feed listed again after we had not seen them for more than two hours. Their status dates from before that absence, so we have not seen them hold or move since. Single vessels drop off and return on most runs, so a count above zero does not mean our collection stopped. They are in none of aisConcurrentInZone, stranded, strandedOffshore or aisStaleFixInZone. A vessel on a first sighting can also be anchored, so the groups are a split by how status was observed, not terms that add up exactly.",
     "aisGaps": {
-        "ambientDarkRate": 0.232,
-        "ambientEligible": 842,
-        "baseline7d": 23.7,
-        "baselineSampleHours": 107,
-        "count": 24,
-        "countScope": "count is a floor on hulls we stopped receiving, not a count of evasions. Read it against eligibleTankers, the screened tanker population, and against ambientDarkRate, the share of eligible non-tankers that went dark on the identical test. The tanker rate (27.9%) and the ambient rate (23.2%) are close, so the evasion excess is not currently distinguishable from ambient dropout.",
-        "eligibleTankers": 86,
-        "expectedDarkTankers": 25.6,
+        "ambientDarkRate": 0.234,
+        "ambientEligible": 833,
+        "baseline7d": 23.3,
+        "baselineSampleHours": 131,
+        "count": 23,
+        "countScope": "count is a floor on hulls we stopped receiving, not a count of evasions. Read it against eligibleTankers, the screened tanker population, and against ambientDarkRate, the share of eligible non-tankers that went dark on the identical test. The tanker rate (26.1%) and the ambient rate (23.4%) are close, so the evasion excess is not currently distinguishable from ambient dropout.",
+        "eligibleTankers": 88,
+        "expectedDarkTankers": 29,
         "significant": false,
-        "stratifiedZ": -0.52,
-        "updatedAt": "2026-12-01T14:30:44.645Z",
-        "vesselsTracked": 9799,
+        "stratifiedZ": -1.54,
+        "updatedAt": "2026-12-02T14:30:43.542Z",
+        "vesselsTracked": 9813,
         "vesselsTrackedScope": "vesselsTracked is a cumulative, all-time, all-type total (every vessel ever recorded anywhere in the wider AIS bbox). It is not the screened population behind count: that population is tankers only, with 50 or more sightings, last seen inside the core area.",
-        "windowCoveragePct": 99.3
+        "windowCoveragePct": 99.7
     },
-    "aisStaleFixInZone": 340,
+    "aisStaleFixInZone": 357,
     "aisStaleFixNote": "aisStaleFixInZone counts vessels still listed in the window whose last AIS fix was 60 minutes or more old when we read it. Their position is where they were, not where they are, so they are in none of aisConcurrentInZone, stranded or strandedOffshore. Of the stale vessels that reported again over three runs on 2026-09-26, 79 had not moved, 36 had moved and 15 had dropped off the feed, so the count left out is part held and part gone. Treat stranded and strandedOffshore as counts of vessels seen holding position within the last hour.",
-    "asOf": "2026-12-01T14:32:06.134Z",
-    "brent": 94.02,
+    "asOf": "2026-12-02T14:36:15.370Z",
+    "brent": 95.78,
     "capeSnapshot": {
         "arrivals24hTotal": 64,
         "asOf": "2026-08-28T08:11:00.812Z",
@@ -215,9 +215,9 @@
             "vesselsTrapped": null
         }
     ],
-    "change24h": 3.96,
-    "change24hUsd": 3.58,
-    "changeSource": "prev-close",
+    "change24h": 2.16,
+    "change24hUsd": 2.03,
+    "changeSource": "trailing-24h",
     "chokepoints": [
         {
             "baselineMedian": 2.5,
@@ -277,23 +277,22 @@
     ],
     "chokepointsNote": "preCrisisBaselineMedian on every row is computed over one fixed window (baselineWindowStart to baselineWindowEnd) anchored to the Hormuz crisis. For hormuz that window is a genuine pre-crisis baseline. For bab-el-mandeb, suez and cape it is not: those routes were already carrying diverted Red Sea traffic within that window, so preCrisisBaselineMedian for those rows reads as wartime volume, not a peacetime figure. baselineMedian is a different figure: the median of the latest 30 daily counts (trailing 30 days), not the fixed window.",
     "dailyBrief": {
-        "brent": 94.02,
+        "brent": 96.14,
         "brentClosedMarket": false,
-        "brentDeltaPct": 3.96,
+        "brentDeltaPct": 4.77,
         "brentFeedDark": null,
         "bullets": [
-            "Iran's Revolutionary Guard claims two tankers, then three in all, struck naval mines near the Strait of Hormuz, carried by 6 outlets including Al Arabiya English and Anadolu Ajans\u0131.",
-            "Brent stood at $94.02 as of 14:15 UTC, up 3.96% since the prior settle; IMF PortWatch recorded 3 transits on November 29, against a pre-crisis baseline of 85 per day.",
-            "The Hill reports US forces destroyed an Iranian sea drone before it could lay mines in the Strait of Hormuz, first reported November 30."
+            "Iran's Revolutionary Guard says two oil tankers struck naval mines and exploded in the Strait of Hormuz, a claim carried by 10 outlets including The Jerusalem Post, Yemen Online, and Anadolu Ajans\u0131.",
+            "Brent crude stood at $96.14, up 4.77% over 24 hours, as of 11:46 UTC; IMF PortWatch recorded 3 transits on November 29, against a pre-crisis baseline of 85 per day."
         ],
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "escalationHealth": "fresh",
-        "eventCount": 63,
-        "generatedAt": "2026-12-01T14:26:26.079Z",
+        "eventCount": 58,
+        "generatedAt": "2026-12-02T12:01:17.905Z",
         "sinceNote": null,
         "source": "ai-assisted",
-        "summary": "The Strait of Hormuz remains effectively closed to commercial shipping, with Iran's Revolutionary Guard claiming a rising count of mine strikes on tankers: the Guard put the toll at 2 tankers, then 3 in all, per outlets including Al Arabiya English, Anadolu Ajans\u0131, A News, ASHARQ AL-AWSAT English, Yahoo, and Arab News PK. These are the Guard's own claims and no maritime authority has stated the same. Iranian state media, including Press TV and IRNA, claim a third tanker suffered a powerful explosion after striking a mine in the southern strait, though those reports originate with the IRGC and are treated as claims. Iran International, citing the Wall Street Journal, reports Iran has expanded attacks to target tugboats assisting stricken vessels. CENTCOM, per U.S. Department of War (.gov) in a report first filed November 30, says US forces earlier destroyed an Iranian mine-laying sea drone. IMF PortWatch recorded 3 transits on November 29, against a pre-crisis baseline of 85 per day. Brent stood at $94.02 as of 14:15 UTC, up 3.96% since the prior settle. As of 14:00 UTC, 49 AIS-visible vessels were holding position away from berth in the Strait of Hormuz and Gulf watch box, a count that leaves out ships within 25km of a working port and is low because the AIS receivers are hearing fewer ships than usual, not because vessels left. On the Hormuz Index, Crisis Pressure, the state composite, sits in the extreme band, with its value set by physical transit deviation alone; the Escalation Forecast sits in the elevated band, flat over 24 hours, with the Brent-WTI forward spread as its top contributor.",
-        "transitsAgeDays": 2,
+        "summary": "Throughput in the Strait of Hormuz remains near a standstill: IMF PortWatch recorded 3 transits on November 29 against a pre-crisis baseline of 85 per day, and 58 headlines have been indexed in the last 24 hours. Iran's Revolutionary Guard says two oil tankers struck naval mines and exploded in the strait, a claim carried by 10 outlets including The Jerusalem Post, Yemen Online, MarineLink, Yahoo, AzerNews, and Anadolu Ajans\u0131; no maritime authority has stated this independently. A cargo ship carrying 2,800 metric tons of Russian corn sank at Iran's northern port of Anzali with 15 crew initially reported missing, per MarineLink relaying Iran's Fars news agency. Data Portuaria reports that attacks struck several vessels in the strait, including the tanker Leader; India's shipping minister says the Leader's 10 Indian crew are safe. Brent crude stood at $96.14, up 4.77% over 24 hours, as of 11:46 UTC; WTI stood at $87.64. As of 11:30 UTC, 61 AIS-visible vessels were holding position away from berth in the Strait of Hormuz and Gulf watch box, a count that leaves out ships within 25km of a working port and is low because the AIS receivers are hearing fewer ships than usual, not because vessels left. On the Hormuz Index, Crisis Pressure, the state composite, sits in the extreme band, flat over 24 hours, with its value set by physical transit deviation alone; the Escalation Forecast sits in the elevated band, flat over 24 hours, with the Brent-WTI forward spread as its top contributor.",
+        "transitsAgeDays": 3,
         "transitsAsOfDate": "2026-11-29",
         "transitsToday": 3
     },
@@ -314,12 +313,12 @@
         "preCrisisBaselineMedian": 85,
         "previousDate": "2026-11-28",
         "previousNTotal": 2,
-        "updatedAt": "2026-12-01T12:28:02.073Z"
+        "updatedAt": "2026-12-02T11:07:29.488Z"
     },
     "dataHealth": {
         "aisGaps": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:30:44.645Z"
+            "verifiedAt": "2026-12-02T14:30:43.542Z"
         },
         "cape": {
             "source": "stale",
@@ -336,11 +335,11 @@
         },
         "chokepoints": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:25:16.561Z"
+            "verifiedAt": "2026-12-02T14:25:25.892Z"
         },
         "dailyBrief": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:26:26.079Z"
+            "verifiedAt": "2026-12-02T12:01:17.905Z"
         },
         "dailyTransits": {
             "source": "live",
@@ -348,11 +347,11 @@
         },
         "events": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:18:00.000Z"
+            "verifiedAt": "2026-12-02T14:07:12.000Z"
         },
         "gas": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:00:59.964Z"
+            "verifiedAt": "2026-12-02T14:01:01.003Z"
         },
         "insurance": {
             "authoredAt": "2026-10-07T00:00:00.000Z",
@@ -362,11 +361,11 @@
         },
         "markets": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:30:46.653Z"
+            "verifiedAt": "2026-12-02T14:30:51.942Z"
         },
         "oil": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:25:31.346Z"
+            "verifiedAt": "2026-12-02T14:28:29.568Z"
         },
         "pipelines": {
             "authoredAt": "2026-10-12T00:00:00.000Z",
@@ -375,23 +374,23 @@
         },
         "ports": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:30:44.443Z"
+            "verifiedAt": "2026-12-02T14:30:58.167Z"
         },
         "sanctioned": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:00:55.051Z"
+            "verifiedAt": "2026-12-02T14:15:05.604Z"
         },
         "ships": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:15:29.441Z"
+            "verifiedAt": "2026-12-02T14:32:32.486Z"
         },
         "spr": {
             "source": "live",
-            "verifiedAt": "2026-11-30T20:00:51.998Z"
+            "verifiedAt": "2026-12-01T20:01:07.974Z"
         },
         "stranded": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:30:44.443Z"
+            "verifiedAt": "2026-12-02T14:30:58.167Z"
         },
         "tradeImpact": {
             "authoredAt": "2026-05-05T00:00:00.000Z",
@@ -401,148 +400,148 @@
         },
         "vesselRisk": {
             "source": "live",
-            "verifiedAt": "2026-12-01T14:30:44.872Z"
+            "verifiedAt": "2026-12-02T14:30:43.747Z"
         }
     },
     "dataHealthNote": "dataHealth.events reflects producer health, not event recency, UNLESS no event has arrived for 12 hours, after which it falls back to the plain event-age gate, so a very quiet stretch beyond 12 hours can still read stale even with a healthy pipeline. Use dataHealth.events.verifiedAt for the newest event time.",
     "events": [
         {
             "description": "",
-            "id": "rss_1s9ckpd",
+            "id": "rss_zelxao",
             "lat": null,
             "lng": null,
-            "occurredAt": "2026-12-01T14:18:00.000Z",
-            "severity": "low",
-            "source": "live",
-            "sourceName": "Middle East Monitor",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLWZQdmp4NWF4RXNoV0tFWl9IaHdsdHhMWUVNUWc2MGJUZWEySmVOY0VqT2pQUnc5d1F4WmNGVnU0Si1pNE9DdkhxdC1NdEhRUU9lZ2g5dDJvdzdQRXJ2OXpwZkh6ZEZoYzBGTV9uY3pISm5JZHVtTnVBbUwtTU5wbUM2VEVCQmtKcVY0SlI1WGM2U2JQOHBfcHllXzBRejlaMFN6OWpLazRKUElNcmZNcVJWSVNudjdkNnd4d3liQU9ZTUxidlpz0gHMAUFVX3lxTE1QTEpmeHpWV3hBblRzWGlzYVFWWXBzVFg4OG95SjNBbVM1LWJzb2g1QkNlcHhXa2ZIUnEtbTlSeFJOSjV3elZLZFRPOG1PRFBsZUhtLXljajdHY3dpdmFFc1ppaXEwaXNVZEtMRVZCeHU5ZjRHY0Exc1c5R2xCOF95eGY3Z2tKdG1DZ1dieXdtTVVianNQZVEybEZGRjJSY3Q4NVNIcWNBaGxwNklVeEdtaVVGVUwyR0tSSG44MmFZcWNpd2k5eXFwemVpNA?oc=5",
-            "title": "Iran proposes reopening Strait of Hormuz within 48 hours subject to seven conditions",
-            "type": "negotiation",
-            "vessel": null
-        },
-        {
-            "description": "Iran Attacks The Boats That Rescue Tankers In Strait Of Hormuz https://houseofsaud.com/",
-            "id": "rss_1mhogff",
-            "lat": null,
-            "lng": null,
-            "occurredAt": "2026-12-01T13:57:27.000Z",
-            "severity": "medium",
-            "source": "live",
-            "sourceName": "houseofsaud.com",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sbnBweU1Gd0YzX1djQ1dFTVZkV0xFTU9oRjVaYzFiQmVWYjZWbVpCYTdYemR1d1l6eWdjZ3NxMXVEajJ0aWlwXzRhcUxjSVRkbV9MUHprODlsUVlkR2paZm5LN2t3T3JQ?oc=5",
-            "title": "Iran Attacks The Boats That Rescue Tankers In Strait Of Hormuz",
-            "type": "strike",
-            "vessel": null
-        },
-        {
-            "description": "The IRGC Navy says the tanker suffered a powerful explosion and caught fire in the early hours of the day.",
-            "id": "rss_1ufwkub",
-            "lat": null,
-            "lng": null,
-            "occurredAt": "2026-12-01T13:45:27.267Z",
-            "severity": "low",
-            "source": "live",
-            "sourceName": "Press TV \u00b7 Tehran state media",
-            "sourceUrl": "https://presstv.co.uk/Detail/2026/12/01/782072/third-tanker-catches-fire-after-striking-sea-mine-in-southern-strait-of-hormuz-irgc-navy",
-            "title": "3rd tanker catches fire after striking sea mine in southern Hormuz Strait: IRGC",
-            "type": "ship_incident",
-            "vessel": null
-        },
-        {
-            "description": "",
-            "id": "rss_q97xy2",
-            "lat": null,
-            "lng": null,
-            "occurredAt": "2026-12-01T13:26:37.000Z",
+            "occurredAt": "2026-12-02T14:07:12.000Z",
             "severity": "high",
             "source": "live",
-            "sourceName": "Newsquawk",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRFNueG1xTWpPQ05ERzBHY18zN2RzYlRVLXUwMVNGQzhQal9tQWJ2V1BHblB6cm15N3ZmLUdETGtXc0JfSGVmOWZHX2Z0ZGVTYTBhU0xGRl9SOW9lVTRoZzBLNE9ybkNydW82Qk9HcWh5UXdBY0V3Si1BVi1MNVc0alVReThWRUNJUlBIcEVGZ0hCeC1uQmtFNkFOektMVEJfU184RGktMm81azZ6LWhQSXdRbUR6LTVjNnBkYl83NjBORF9pUzFTNFcwSXVtN3pscDdRNmJQV2tKSjlUOUVIYm02d1RDclFi?oc=5",
-            "title": "Oil tanker was targeted in the Strait of Hormuz a short while ago by the IRGC for violating traffic laws, reports Naya",
+            "sourceName": "The Times of Israel",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeDlVWnFaR1U5M3ZqOTcwV0p5XzA3VkI1NGpCeVpWaEdlOFAxSW84T0g0VV9EVmNBRDdYQkozQVZ4RTBMbVNwZ2pfQUhEcFNhakdZOWwxX3NnS1pzeWNRQmExRnJXcXlGbkVtQzZrMEJSbXFrLTljN1ZBby1lMkxaYlg0d2E3bWdMZUlraks4Snc2M0pjOTM4aGhTY1ktWHIz?oc=5",
+            "title": "LNG tanker said hit by projectile in Strait of Hormuz",
             "type": "ship_incident",
             "vessel": null
         },
         {
             "description": "",
-            "id": "rss_zqmgdi",
+            "id": "rss_19r6ad4",
             "lat": null,
             "lng": null,
-            "occurredAt": "2026-12-01T13:16:36.000Z",
-            "severity": "medium",
+            "occurredAt": "2026-12-02T13:58:33.000Z",
+            "severity": "high",
             "source": "live",
-            "sourceName": "Tasnim \u00b7 Tehran state media",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazFmZVJ5NXAwSndzYWNZSDdkZmc5OHRYdmVpLUVvLWhQcndiZmcwUFIwem9PamZfZlRCbWppZURRaVlwZW1PWUJ5UkRTYjBZb0thamg2aFZ1ajladXFJbnBjZHdsX3dza2FLMElPZUlZZHI2VVJua3dZOVZfM0RreDlSUWtVeV9vOERMZXRHc1JXZUpEX3FBTzNFZTVhZ0RjT2ZmbWFTdlF5Ni1mNU51dERpY3rSAboBQVVfeXFMUExNcU4zdHU2M19pd1ZVTnJPR3JOalFpZWdXMDFSSGxDSWM1eVMyNkllb0xxNzk3RkxnLUNRa1BkaVVTTE1EZS1xTDBYdzV2TE9pYkNxTFNabmhZRm8ya2ViWlI3MDdzZXhRejlMQ1pMR2Iwc0NFNUxFdzRTZzZQb3hsWW5OT2dFdUZ6OWg1SmxLOUlCNW9fS2xydXFNUTZfdkVZQWRYNV9kUXpES1NpLUhZb1hRZGRhbWpn?oc=5",
-            "title": "Third Tanker Explodes in Southern Strait of Hormuz in One Day",
+            "sourceName": "WANA \u00b7 Tehran state media",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVHh3TU0tZTVSbFUyQWhQZXJfMlRBTm43Wl9DbzYtemx5MzZvWlNUd3dGRGxnV1JZUk5jeUQxNzBWdVNZNi1sVmZDRUNYTVVFbS1uYW4yTGtveHhRWGFJaXNNNnZCNjFNck9pd0luTnVKS1NCLV8tM0RnVHJLVVlTdFJvcVFsR3lrMzZVbElvNTctQQ?oc=5",
+            "title": "LNG Carrier Hit by Unknown Projectile While Exiting Strait of Hormuz",
             "type": "ship_incident",
             "vessel": null
         },
         {
             "description": "",
-            "id": "rss_5fcp15",
+            "id": "rss_rd1gpc",
             "lat": null,
             "lng": null,
-            "occurredAt": "2026-12-01T13:07:30.000Z",
-            "severity": "low",
+            "occurredAt": "2026-12-02T13:52:16.000Z",
+            "severity": "high",
             "source": "live",
-            "sourceName": "TradeWinds News",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMTlQbEhMbXExV1VjZjh3OG4yVGJqdXdEMEF0NzluRUxKNlhKd1VsWktUYUZfZEx0RXpVbUMxdFJlWnBpVXQtVTNCczAzS09ad3luZnBpXzAtN0JCd2RvYUlHT3AzSUp6d3drWnA2LVY2cEptUFdwam1aWGloRlFJbDBFaExNUFR2S0xKdHZCVHBRS05yeDA1QmdBN0owOTVkZDNDUHVxQmc0dkY1bEd3bFNETVU1Y2VnSmxrUjN0T04?oc=5",
-            "title": "Three tankers \u2018on fire\u2019 after being struck in Strait of Hormuz, Iran claims",
-            "type": "ship_incident",
-            "vessel": null
-        },
-        {
-            "description": "Tehran, IRNA \u2013 The Islamic Revolution Guards Corps (IRGC) Navy has announced that the third violating oil tanker caught fire after hitting a sea mine in the southern part of the Strait of Hormuz.",
-            "id": "rss_i792ze",
-            "lat": null,
-            "lng": null,
-            "occurredAt": "2026-12-01T12:46:10.000Z",
-            "severity": "low",
-            "source": "live",
-            "sourceName": "IRNA \u00b7 Tehran state media",
-            "sourceUrl": "https://en.irna.ir/news/86337818/Third-oil-tanker-catches-fire-after-hitting-sea-mine-in-Strait",
-            "title": "Third oil tanker catches fire after hitting sea mine in Strait of Hormuz",
+            "sourceName": "Anadolu Ajans\u0131",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaEp5N1AwWXJ6M09EQ2JJX2xCa3pnTExVVi0yX04zZ192QkRNMjROcnpoWGF1Zng1ekQ1RDRMdGFQdTlYNXpJZTJvTmVCVUFuNTU0OW8zbGtnRUEwVHRMVlpVWG9USWl1NlpKWEVieWp4VV9zX3RTYXY5QkFEakZ6aHh4X2dZcWQzMHN1OG5iNG80SFYxck1JYjM5N2thUE5DQUNxYUtRU3V0MU0tSGFnbkZ6bmhQd3dGYUZnTE1qQmRtT1lLRUVFbmp6Q2Y?oc=5",
+            "title": "Tanker hit by \u2018unknown projectile\u2019 while exiting Strait of Hormuz, UK maritime agency says",
             "type": "ship_incident",
             "vessel": null
         },
         {
             "description": "",
-            "id": "rss_1y2ch0e",
+            "id": "rss_b8193t",
             "lat": null,
             "lng": null,
-            "occurredAt": "2026-12-01T12:45:00.000Z",
-            "severity": "low",
+            "occurredAt": "2026-12-02T13:47:38.000Z",
+            "severity": "high",
             "source": "live",
-            "sourceName": "Insurance Journal",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzNE9WRGhYeWJERXBDWDZxMF80dzFmVVRNU2FUdHY4TjZvNmdaeGRSU2VIUVJlellhUjdUaHlIcUZGdURmUmw0UW43ckgxQ0NYUjFHcG0xTGx1dGZJWXI5YncyRUZ0WjJkUHBpV196d004NXpQSXh2VGtwVzBLdw?oc=5",
-            "title": "Iran Says Three Tankers Hit Naval Mines Near the Strait of Hormuz",
+            "sourceName": "Ship & Bunker",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbDhTUWdhd1d4SXpvakJ3aVFMQ0pzeHcxSnN5UjZIanMxd2t6SGg1d1dTQ2xaWWVMMUk0MkhmVmtWZURPQTUyVzhFUHhLRWVBT09Db0FHREtPSTUwNFBvMDhyeHc4OHQ2WGxudjM1UTBmU2dHQ3ZxazdHODJoak1aa1I3RHdrX243eS1HSi1PSUdjX3VmUlNDZm9n?oc=5",
+            "title": "LNG Tanker Struck by Projectile in Strait of Hormuz",
             "type": "ship_incident",
             "vessel": null
         },
         {
             "description": "",
-            "id": "rss_1w8xlos",
+            "id": "rss_1mmi3sm",
             "lat": null,
             "lng": null,
-            "occurredAt": "2026-12-01T12:11:07.000Z",
-            "severity": "low",
+            "occurredAt": "2026-12-02T13:44:14.000Z",
+            "severity": "high",
             "source": "live",
-            "sourceName": "Yahoo",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFVVMGxKcjVTbGhPbkFhckNVVDJBLUZkZU11ZWtIcGNqSHVqNDJSVUYydXd3SWw3Q1I5LXlwQnI1dmhlazJSbGFUT193R3o4YXg3MWxhelUtYnduY0c2LUNQLW1jdmQ4SGVxZ0RzY002NUNGOG1QYVVKZTI1VlJmT3AzamxubG5lYkpmWHpTaHZRMmdxeTVKeElvX1BBQQ?oc=5",
-            "title": "Iran is Reportedly Expanding Attacks in the Strait of Hormuz. It is Now Targeting Tugboats Helping Oil Flow.",
+            "sourceName": "Gulf News",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeGp0eVRleDdmQTBJSzhWT1dZdlQ5Q1YzSDdGdEhpUTE0dERsM2Y1MHlVZEpidEFDT0ctdTFFdkNkM29Gbjh0dTJCOFBneHZEdWNnVDU5THpEMGhRNDdPclAzVm5YeWtWTl9iaHQtcnJCN0VoS3MycHNqaTdMdE5nbVZTRW4xWEdYVXJVNkdUTVF4Sk5Ebjh0MG01akxEU09kMnZ3TUd4d2hCMVVxQ0xJN2Y0ekJGSFdtUWY1ZDVlWFR2N0F1aXFfXzQwbE8yVGI4TU1HaXlLcEPSAesBQVVfeXFMT0llNWJTZTk3V0lHN00yOE00TkFQOEx5VG9VdUcwU3RQdDhhUFV1UnhkY0F6d0FKWlpvNWFmWUZUM1hteUhJbTNzTEF2VVRyNkJVWUl1MWkxUnh2YlBtUGlpSjd5TDhOcGFYVVVQbGgwaXpHanVZVDRvVmowaXRiNzlmTlVKMi1lTjRtQXlOVW4zS0pZWjgwR0pqTGpNclBha0I0X25yUlhKQk9JS2ZESm5ldE1CaVBZd1EzN1kyLVdEcHBZYWtHVnV4OUxfaVRYZGJRWlpwWFEyZGt6dTgzMWtsVUxBeF93WkJDMA?oc=5",
+            "title": "Two Indians among crew safe after projectile attack on tanker in Strait of Hormuz: Indian minister",
             "type": "strike",
             "vessel": null
         },
         {
             "description": "",
-            "id": "rss_lcvs9m",
+            "id": "rss_kg3mum",
             "lat": null,
             "lng": null,
-            "occurredAt": "2026-12-01T11:59:50.000Z",
+            "occurredAt": "2026-12-02T13:37:22.000Z",
+            "severity": "high",
+            "source": "live",
+            "sourceName": "Al Arabiya English",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYmt0SmpiQmxnYVRaYldBV2tfbFR2Z0hhMmZuT3F1cndFUFVPRHViNUc4bXEzbk1vb0NxVDlEejI5bDF5dG1pR25HRGlkRjd4TW1OcUZtVXFHWEM1ZldHRURTbUt4RFl1cUp4MXAycE9kRko2bkdyamZ2OGl1VGI0U0lJTUhLMWk2QjZmXzNueUpTaVAweFVNSkVYRTFXOXBzY3g4QnZWYmJmc05pZUtFMTZsNHNEc2Jy0gG-AUFVX3lxTE9Xa2dEZ1pKbGtQdXAwNWpnU1VXa0dZSmVQenA5ZHl1OU9MQWM5d1dOVm4za0szelpQbXhsUHFTTlFscVR3cy1PY0VJcVdYcDRkeS1CRC1rNkRkeHpWODRmVDY5blFDZ2gxUTJPRWo1QjZUSl9lVklPU2ZualZiNk1UWWpRRHBvMUtDN3FsTWZHSkU3WVFSYXJWNE9paGtHb1AwVWFybzNPdU5HTmVQNGpVVkY4UThla1J1cVd0eXc?oc=5",
+            "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says",
+            "type": "ship_incident",
+            "vessel": null
+        },
+        {
+            "description": "",
+            "id": "rss_fmbxf4",
+            "lat": null,
+            "lng": null,
+            "occurredAt": "2026-12-02T12:53:15.000Z",
+            "severity": "medium",
+            "source": "live",
+            "sourceName": "Reuters",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1ZCTnhCbGRFOGljUWhYSXFtOHA1cXY0X2Q5QkNuVmJlamtJcmJ5UG5xZlVxTjdzTUFSWWQwNjdOMUxxWm92VDFNQ0dCa0h0dGU2LUhuQzhfbWt4OFNvX0ExcGc5WGxybDhMM1hNVGNxX2hVM1R0Tnl3RWIyUDVLX09YN3RGa1I0MllkaVJ0R3lvazMyb1lUN3k5VTRGSVVXU0g5SFUteTYwUlR0eUtBMXpvMXliaDB5VWRzejJnZw?oc=5",
+            "title": "Gulf oil exports edge down in November as ship attacks stay near record high",
+            "type": "strike",
+            "vessel": null
+        },
+        {
+            "description": "Iran Claims Tanker Fire, 5 Mine Strikes In Strait Of Hormuz https://houseofsaud.com/",
+            "id": "rss_13zr3dx",
+            "lat": null,
+            "lng": null,
+            "occurredAt": "2026-12-02T12:07:19.000Z",
             "severity": "low",
             "source": "live",
-            "sourceName": "The Jerusalem Post",
-            "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mLVJzaXBxcTVwYm9kUVNkd3NVc1dxUzQtRXEzdXpEN2FfcnVBZlpfeUhwTFFNMHNhSGN0Y2NqWjN4REFNYXNaVVp2N1B6VDJlU1N4bmVMbG1yZnlqVWdjTmdHTkw2TnU0clE?oc=5",
-            "title": "Three oil tankers sink in Hormuz as Iran's IRGC says it will counter US blockade",
+            "sourceName": "houseofsaud.com",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hR0pPbGZncTBnXzlCWGpQWWJyaUxxZ3p3cm1kUmRGQ2dKZV93OFZfaVg1QzF4c1ljTXJnSWs4MTFFbWVwMWJ2c3d4anRVTU9KV1Iyb2E5YmtGM1NQLVRURGRTR2xUeF9tRWc?oc=5",
+            "title": "Iran Claims Tanker Fire, 5 Mine Strikes In Strait Of Hormuz",
+            "type": "strike",
+            "vessel": null
+        },
+        {
+            "description": "",
+            "id": "rss_1craxqx",
+            "lat": null,
+            "lng": null,
+            "occurredAt": "2026-12-02T11:53:37.000Z",
+            "severity": "low",
+            "source": "live",
+            "sourceName": "NewsCord",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNkdBOUFYVFVMT0ZUSE84TDRUM0o5N1o1V080bVJBbEFWV05LWnNGU19HZTgxX0R4UkpkaVpneXNtS2NmQWRKenBNUkc5bHhjQkQ3bEZuX0I5czdxa0psWUxiRGxZazJHVzVhSjNEY0tMSkRkUHozVWNyMHVPQTU5anRMR2sxT1pFSjg2Sk1lWFJlWFVCOUNPY2Q3WnZPVllBMVBqdGViSk9iNXJ4eDJxVE1jZVRzaWlUcjE2b0FtV3lUbDIxcTIycjBFVjJsWHBXRGtJOXMwdWF6MkMtYzJ5OE05aWJjd0RMcF9SQWtRNjNCTlV3bi1kSHZRRQ?oc=5",
+            "title": "Iran\u2019s IRGC Navy Says Two Oil Tankers Exploded, Caught Fire After Striking Mines in Strait of Hormuz",
+            "type": "ship_incident",
+            "vessel": null
+        },
+        {
+            "description": "",
+            "id": "rss_8yoljx",
+            "lat": null,
+            "lng": null,
+            "occurredAt": "2026-12-02T11:49:00.000Z",
+            "severity": "low",
+            "source": "live",
+            "sourceName": "Saudi Gazette",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaW5wdkF2U0FyTUxkM2E4WjlraGtEVWdhQl80VGZkWDNtemNzb3plQjFtcGdOVnFMd0lsQlN0RkNZeHFCVFJsQkFubEpEdTdlMTdXQm5LWW03SVE2MEwwZlc3T0xnckdoUFVEZG9HdkZmUUFXaXAwN2hCNG4wV2FXMV9VNzZWMGJjZnNrdFdQS1VJZS04ZE90ZEFjemptdkVlRmVUeUZmdzE3U1RieS1fWjFNQk5teDVyRkFHTENR?oc=5",
+            "title": "Iran says tankers catch fire after hitting sea mines in Strait of Hormuz",
             "type": "ship_incident",
             "vessel": null
         }
@@ -551,17 +550,17 @@
     "gas": {
         "nationalAvgCents": 353,
         "nationalAvgUsd": 3.53,
-        "newestUpdatedAt": "2026-12-01T14:00:59.964Z",
+        "newestUpdatedAt": "2026-12-02T14:01:01.003Z",
         "stateCount": 51
     },
     "gasNote": "gas.nationalAvgUsd and gas.nationalAvgCents are straits.live's own unweighted mean of the per-state regular-grade averages (50 states + DC), not AAA's published national average, which is volume-weighted and reads differently.",
     "hormuzIndex": {
-        "asOf": "2026-12-01T14:30:37.084Z",
+        "asOf": "2026-12-02T14:30:39.882Z",
         "crisisPressure": {
             "band": "extreme",
-            "confidence": 7,
+            "confidence": 8,
             "confidenceNote": "Dispersion band, not a certainty score: the weighted standard deviation of the component scores, scaled by 0.4 and clamped 2-15. Higher means the inputs disagree with each other more, not that the reading is more certain; lower means they agree. Method: https://straits.live/methodology#confidence",
-            "delta24h": null,
+            "delta24h": 0,
             "indexHealth": "fresh",
             "inputsAsOf": "2026-11-29T00:00:00.000Z",
             "value": 89
@@ -570,10 +569,10 @@
             "band": "elevated",
             "confidence": 12,
             "confidenceNote": "Dispersion band, not a certainty score: the weighted standard deviation of the component scores, scaled by 0.4 and clamped 2-15. Higher means the inputs disagree with each other more, not that the reading is more certain; lower means they agree. Method: https://straits.live/methodology#confidence",
-            "delta24h": 0,
+            "delta24h": 1,
             "indexHealth": "fresh",
-            "inputsAsOf": "2026-12-01T13:43:23.000Z",
-            "value": 55
+            "inputsAsOf": "2026-12-02T13:44:40.000Z",
+            "value": 56
         },
         "methodologyUrl": "https://straits.live/methodology#hormuz-index",
         "methodologyVersion": "0.7.30"
@@ -611,31 +610,31 @@
     },
     "insuranceMultiple": null,
     "iranRate": {
-        "ageHours": 0.4,
+        "ageHours": 0.5,
         "basis": "direct",
-        "buyRial": 2929500,
-        "buyToman": 292950,
+        "buyRial": 2962000,
+        "buyToman": 296200,
         "delta7dLagDays": null,
-        "delta7dPct": 4.04629384221221,
-        "deltaDayPct": -1.3321045576407506,
-        "midRial": 2944250,
+        "delta7dPct": 2.74374460742019,
+        "deltaDayPct": 1.1123376072004756,
+        "midRial": 2977000,
         "pair": "IRR_USD",
-        "sellRial": 2959000,
-        "sellToman": 295900,
+        "sellRial": 2992000,
+        "sellToman": 299200,
         "stale": false,
-        "updatedAt": "2026-12-01T14:09:13.762Z"
+        "updatedAt": "2026-12-02T14:09:25.083Z"
     },
     "iranRateNote": null,
     "jwc": {
         "arabianGulfMentioned": true,
-        "checkedAt": "2026-12-01T12:00:42.326Z",
+        "checkedAt": "2026-12-02T12:00:47.455Z",
         "circularDate": "2026-09-16",
         "circularLabel": "JWLA-035",
         "circularUrl": "https://lmalloyds.com/wp-content/uploads/2026/09/JWLA-035-Black-Sea.pdf",
         "contentHash": "b23b91c1b74092a6",
         "lastChangedAt": "2026-10-07T01:06:15.245Z",
         "regionScore": 29,
-        "updatedAt": "2026-12-01T12:00:41.153Z"
+        "updatedAt": "2026-12-02T12:00:46.436Z"
     },
     "links": {
         "aisGaps": "https://straits.live/api/v1/ais-gaps",
@@ -671,14 +670,14 @@
         "vessels": "https://straits.live/api/v1/vessels"
     },
     "marketClosed": false,
-    "marketTime": "2026-12-01T14:15:15.000Z",
-    "measuredPopulation": 922,
+    "marketTime": "2026-12-02T14:18:10.000Z",
+    "measuredPopulation": 956,
     "narrative": {
-        "arcUpdated": "2026-11-30",
-        "arcUpdatedAt": "2026-11-30T15:17:39Z",
-        "summary": "The Strait of Hormuz has been effectively closed to shipping since February 28. Iran re-declared it closed after the July ceasefire collapsed, and the war has spread to the Bab el-Mandeb, where the Houthis and Yemen's Saudi-backed government contest the coast. UKMTO counted 35 vessels hit in October, per Reuters, and has reported more since November 16, the latest a tanker off Limah, Oman, and a tug off Dibba, UAE, late on November 28. ADNOC L&S said a sailor missing since its ship was hit on November 17 was found dead, though India's shipping minister had said on November 18 that her whole crew was safe. Iran's Guard and army claim mine strikes almost daily, none confirmed by a maritime authority. The United States blockades Iranian ports, including ship-to-ship transfers, and struck Qeshm on November 2 and 17; Iran has since attacked Bahrain and Kuwait. On November 29 US forces destroyed a Guard sea drone they said was laying mines. Washington and Tehran trade terms through Qatari and Omani mediators: Iran says it would reopen the strait within two days if the US meets its conditions, Washington hasn't accepted them, and nothing has been signed."
+        "arcUpdated": "2026-12-01",
+        "arcUpdatedAt": "2026-12-01T14:11:26Z",
+        "summary": "The Strait of Hormuz has been effectively closed to shipping since February 28. Iran re-declared it closed after the July ceasefire collapsed, and the war has spread to the Bab el-Mandeb, where the Houthis and Yemen's Saudi-backed government contest the coast. UKMTO counted 35 vessels hit in October, per Reuters, and has reported more since November 16, the latest a tanker and a tug late on November 28. On December 1 a drone attack targeted the tanker MT Leader; India's shipping minister said her crew are safe. After ADNOC L&S's ship was hit on November 17, India's shipping minister called her crew safe, but a missing sailor was later found dead. Iran's Guard and army claim mine strikes almost daily, none confirmed by a maritime authority. The United States blockades Iranian ports, including ship-to-ship transfers, and struck Qeshm on November 2 and 17; Iran has since attacked Bahrain and Kuwait. On November 29 US forces destroyed a Guard sea drone they said was laying mines. Washington and Tehran trade terms through Qatari and Omani mediators: Iran says it would reopen the strait within two days if the US meets its conditions, Washington hasn't accepted them, and nothing has been signed."
     },
-    "oilAsOf": "2026-12-01T14:25:31.346Z",
+    "oilAsOf": "2026-12-02T14:28:29.568Z",
     "pipelineBypass": [
         {
             "authoredAt": "2026-10-27T00:00:00.000Z",
@@ -733,152 +732,152 @@
         {
             "closeAt": "2027-01-01T04:59:00Z",
             "id": "polymarket_665374",
-            "liquidityUsd": 216758.49543,
-            "probability": 0.034,
+            "liquidityUsd": 254790.50857,
+            "probability": 0.0345,
             "question": "Will the U.S. invade Iran before 2027?",
             "sourceUrl": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
             "stale": false,
             "staleSince": null,
             "title": "Will the U.S. invade Iran before 2027?",
-            "updatedAt": "2026-12-01T14:30:46.653Z",
+            "updatedAt": "2026-12-02T14:30:51.942Z",
             "venue": "polymarket",
             "volumeUnit": "usd",
-            "volumeUsd": 82103743.37560001
+            "volumeUsd": 82221333.683976
         },
         {
             "closeAt": "2027-01-01T04:59:00Z",
             "id": "polymarket_2176270",
-            "liquidityUsd": 288655.80826,
-            "probability": 0.024,
+            "liquidityUsd": 308879.74226,
+            "probability": 0.0185,
             "question": "Strait of Hormuz traffic returns to normal by December 31?",
             "sourceUrl": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-by-december-31",
             "stale": false,
             "staleSince": null,
             "title": "Strait of Hormuz traffic returns to normal by December 31?",
-            "updatedAt": "2026-12-01T14:30:46.653Z",
+            "updatedAt": "2026-12-02T14:30:51.942Z",
             "venue": "polymarket",
             "volumeUnit": "usd",
-            "volumeUsd": 18623704.43113
+            "volumeUsd": 18671302.663120996
         },
         {
             "closeAt": "2027-01-01T04:59:00Z",
             "id": "polymarket_3128886",
-            "liquidityUsd": 151670.44493,
-            "probability": 0.126,
+            "liquidityUsd": 128578.47393,
+            "probability": 0.0785,
             "question": "US announces end of Iranian blockade by December 31, 2026?",
             "sourceUrl": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
             "stale": false,
             "staleSince": null,
             "title": "US announces end of Iranian blockade by...?: US announces end of Iranian blockade by December 31, 2026?",
-            "updatedAt": "2026-12-01T14:30:46.653Z",
+            "updatedAt": "2026-12-02T14:30:51.942Z",
             "venue": "polymarket",
             "volumeUnit": "usd",
-            "volumeUsd": 7350547.981207
+            "volumeUsd": 7483269.4039900005
         },
         {
             "closeAt": "2027-01-01T04:59:00Z",
             "id": "polymarket_3128768",
-            "liquidityUsd": 49667.3058,
-            "probability": 0.11,
+            "liquidityUsd": 31255.6099,
+            "probability": 0.115,
             "question": "Iran full airspace closure by December 31?",
             "sourceUrl": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
             "stale": false,
             "staleSince": null,
             "title": "Iran full airspace closure by...?: Iran full airspace closure by December 31?",
-            "updatedAt": "2026-12-01T14:30:46.653Z",
+            "updatedAt": "2026-12-02T14:30:51.942Z",
             "venue": "polymarket",
             "volumeUnit": "usd",
-            "volumeUsd": 1380011.6903489998
+            "volumeUsd": 1398460.000088
         },
         {
             "closeAt": "2027-04-01T03:59:00Z",
             "id": "polymarket_4906129",
-            "liquidityUsd": 145479.7052,
-            "probability": 0.415,
+            "liquidityUsd": 154236.1413,
+            "probability": 0.405,
             "question": "US announces end of Iranian blockade by March 31, 2027?",
             "sourceUrl": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
             "stale": false,
             "staleSince": null,
             "title": "US announces end of Iranian blockade by...?: US announces end of Iranian blockade by March 31, 2027?",
-            "updatedAt": "2026-12-01T14:30:46.653Z",
+            "updatedAt": "2026-12-02T14:30:51.942Z",
             "venue": "polymarket",
             "volumeUnit": "usd",
-            "volumeUsd": 1049009.458814
+            "volumeUsd": 1078478.996683
+        },
+        {
+            "closeAt": "2027-01-01T04:59:00Z",
+            "id": "polymarket_5087228",
+            "liquidityUsd": 46997.2479,
+            "probability": 0.055,
+            "question": "US-Iran Hormuz Agreement by December 31, 2026?",
+            "sourceUrl": "https://polymarket.com/event/us-iran-hormuz-agreement-byptptpt-20260803235957575",
+            "stale": false,
+            "staleSince": null,
+            "title": "US-Iran Hormuz Agreement by...?: US-Iran Hormuz Agreement by December 31, 2026?",
+            "updatedAt": "2026-12-02T14:30:51.942Z",
+            "venue": "polymarket",
+            "volumeUnit": "usd",
+            "volumeUsd": 1013903.955722
         },
         {
             "closeAt": "2027-01-01T04:59:00Z",
             "id": "polymarket_1170144",
-            "liquidityUsd": 112832.17139,
+            "liquidityUsd": 119941.6578,
             "probability": 0.0125,
             "question": "Will the US officially declare war on Iran by December 31, 2026?",
             "sourceUrl": "https://polymarket.com/event/will-the-us-officially-declare-war-on-iran-by",
             "stale": false,
             "staleSince": null,
             "title": "Will the US officially declare war on Iran by...?: Will the US officially declare war on Iran by December 31, 2026?",
-            "updatedAt": "2026-12-01T14:30:46.653Z",
+            "updatedAt": "2026-12-02T14:30:51.942Z",
             "venue": "polymarket",
             "volumeUnit": "usd",
-            "volumeUsd": 989255.6460980001
+            "volumeUsd": 994407.1395830001
         },
         {
             "closeAt": "2027-01-01T04:59:00Z",
-            "id": "polymarket_5087228",
-            "liquidityUsd": 49900.0345,
-            "probability": 0.065,
-            "question": "US-Iran Hormuz Agreement by December 31, 2026?",
-            "sourceUrl": "https://polymarket.com/event/us-iran-hormuz-agreement-byptptpt-20260803235957575",
+            "id": "polymarket_5375148",
+            "liquidityUsd": 5613.112,
+            "probability": 0.085,
+            "question": "Iran-Oman Hormuz Agreement by December 31?",
+            "sourceUrl": "https://polymarket.com/event/iran-oman-hormuz-management-agreement-byptptpt-20260804222725871",
             "stale": false,
             "staleSince": null,
-            "title": "US-Iran Hormuz Agreement by...?: US-Iran Hormuz Agreement by December 31, 2026?",
-            "updatedAt": "2026-12-01T14:30:46.653Z",
+            "title": "Iran-Oman Hormuz Management Agreement by...?: Iran-Oman Hormuz Agreement by December 31?",
+            "updatedAt": "2026-12-02T14:30:51.942Z",
             "venue": "polymarket",
             "volumeUnit": "usd",
-            "volumeUsd": 987895.015467
-        },
-        {
-            "closeAt": "2027-02-01T04:59:00Z",
-            "id": "polymarket_2849424",
-            "liquidityUsd": 55555.27152,
-            "probability": 0.972,
-            "question": "Will Strait of Hormuz traffic not return to normal in 2026?",
-            "sourceUrl": "https://polymarket.com/event/which-month-will-strait-of-hormuz-traffic-return-to-normal-20260702155718114",
-            "stale": false,
-            "staleSince": null,
-            "title": "Which month will Strait of Hormuz traffic return to normal?: Will Strait of Hormuz traffic not return to normal in 2026?",
-            "updatedAt": "2026-12-01T14:30:46.653Z",
-            "venue": "polymarket",
-            "volumeUnit": "usd",
-            "volumeUsd": 486792.35306900006
-        },
-        {
-            "closeAt": "2027-01-01T04:59:00Z",
-            "id": "polymarket_2824614",
-            "liquidityUsd": 11100.8133,
-            "probability": 0.065,
-            "question": "Iran charges Hormuz fees by December 31?",
-            "sourceUrl": "https://polymarket.com/event/iran-charges-hormuz-fees-byptptpt-20260625175035466",
-            "stale": false,
-            "staleSince": null,
-            "title": "Iran charges Hormuz fees by...?: Iran charges Hormuz fees by December 31?",
-            "updatedAt": "2026-12-01T14:30:46.653Z",
-            "venue": "polymarket",
-            "volumeUnit": "usd",
-            "volumeUsd": 367701.352601
+            "volumeUsd": 426316.37405300007
         },
         {
             "closeAt": "2026-12-16T04:59:00Z",
             "id": "polymarket_6907990",
-            "liquidityUsd": 64001.5425,
-            "probability": 0.045,
+            "liquidityUsd": 101027.27175,
+            "probability": 0.02,
             "question": "US announces end of Iranian blockade by December 15, 2026?",
             "sourceUrl": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
             "stale": false,
             "staleSince": null,
             "title": "US announces end of Iranian blockade by...?: US announces end of Iranian blockade by December 15, 2026?",
-            "updatedAt": "2026-12-01T14:30:46.653Z",
+            "updatedAt": "2026-12-02T14:30:51.942Z",
             "venue": "polymarket",
             "volumeUnit": "usd",
-            "volumeUsd": 329914.717984
+            "volumeUsd": 377992.648833
+        },
+        {
+            "closeAt": "2027-01-01T04:59:00Z",
+            "id": "polymarket_2824614",
+            "liquidityUsd": 11521.6123,
+            "probability": 0.055,
+            "question": "Iran charges Hormuz fees by December 31?",
+            "sourceUrl": "https://polymarket.com/event/iran-charges-hormuz-fees-byptptpt-20260625175035466",
+            "stale": false,
+            "staleSince": null,
+            "title": "Iran charges Hormuz fees by...?: Iran charges Hormuz fees by December 31?",
+            "updatedAt": "2026-12-02T14:30:51.942Z",
+            "venue": "polymarket",
+            "volumeUnit": "usd",
+            "volumeUsd": 368228.7164309999
         }
     ],
     "premium": {
@@ -892,12 +891,12 @@
         "asOfDate": "2026-11-20",
         "change4wMbbl": -9.12,
         "currentMbbl": 273.46,
-        "updatedAt": "2026-11-30T20:00:51.998Z"
+        "updatedAt": "2026-12-01T20:01:07.974Z"
     },
     "status": "closed",
-    "stranded": 763,
+    "stranded": 672,
     "strandedNote": "`stranded` counts vessels seen holding position within the last hour (from the half-hourly stranded rollup when it is current, as strandedOffshore is, else from the live positions), including ones at berth working cargo at regional ports such as Dubai and Abu Dhabi; a vessel with a stale AIS fix is left out and counted in aisStaleFixInZone instead, not folded into stranded. `strandedOffshore` excludes vessels within 25km of a working port and is the narrower figure the site's own narrative uses. `strandedOffshoreCoverageThin` is true when the newest hour's receiver coverage fell under 80% of its 7-day median, when the offshore count is under half the level it held before receivers lost the Gulf of Oman side in November 2026 (about 111), or while that loss is flagged by hand (since 2026-11-23), whatever the other two tests read; the count is then a floor, because fewer ships were heard, not because ships left, and `measuredPopulation` shows how many hulls were measured.",
-    "strandedOffshore": 49,
+    "strandedOffshore": 57,
     "strandedOffshoreCoverageThin": true,
     "throughputPercent": 4,
     "tradeImpact": {
@@ -925,7 +924,7 @@
         "worldOilAtRiskPct": 25
     },
     "transits": {
-        "asOfAgeDays": 2,
+        "asOfAgeDays": 3,
         "asOfDate": "2026-11-29",
         "baseline": 85,
         "baselineSource": "portwatch-precrisis",
@@ -933,18 +932,18 @@
         "cadence": "daily",
         "cadenceNote": "Completed daily transits (IMF PortWatch crossing count). Not the same as aisConcurrentInZone, which is a snapshot of vessels moving inside the wider Persian Gulf watch box right now, not the Strait channel itself.",
         "count": 3,
-        "freshestDayNote": "The newest PortWatch row is always a Sunday, because IMF publishes weekly on Tuesday against data carrying a ~2-day lag, so the row is about 2 days old when a publish lands and up to 9 days old before the next one. Sunday is the lowest-traffic weekday in this series, so the freshest print reads low against the day before it even in a normal week. Compare it with earlier Sundays, or with baselineMedian, rather than with previousNTotal.",
+        "freshestDayNote": "The newest PortWatch row is always a Sunday, because IMF publishes weekly on Tuesday against data carrying a ~2-day lag, so the row is about 2 days old when a publish lands and up to 9 days old before the next one. Sunday has been the lowest-traffic weekday in this series, so the freshest print tends to read low against the day before it. Compare it with earlier Sundays, or with baselineMedian, rather than with previousNTotal.",
         "provisional": true,
         "stale": false,
         "throughputPct": 4
     },
     "transitsBaseline": {
-        "mean": 114.06,
-        "median": 114,
+        "mean": 113.06,
+        "median": 112,
         "p10": 62,
-        "p90": 165,
+        "p90": 164,
         "sampleHours": 670,
-        "updatedAt": "2026-12-01T14:30:44.443Z",
+        "updatedAt": "2026-12-02T14:30:58.167Z",
         "windowHours": 720
     },
     "verdict": {
@@ -956,15 +955,15 @@
     "vesselRisk": {
         "darkSignal": {
             "ageMin": 0,
-            "asOf": "2026-12-01T14:30:44.645Z",
+            "asOf": "2026-12-02T14:30:43.542Z",
             "available": true
         },
-        "high": 23,
-        "low": 1475,
-        "moderate": 71,
-        "total": 1569,
-        "updatedAt": "2026-12-01T14:30:44.872Z",
+        "high": 22,
+        "low": 1503,
+        "moderate": 74,
+        "total": 1599,
+        "updatedAt": "2026-12-02T14:30:43.747Z",
         "window": "24h"
     },
-    "wti": 85.73
+    "wti": 87.42
 }
