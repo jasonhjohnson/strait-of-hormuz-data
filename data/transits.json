@@ -1,8 +1,50 @@
 {
-    "asOf": "2026-12-20",
-    "asOfAgeDays": 9,
-    "generatedAt": "2026-12-29T14:31:10.614Z",
+    "asOf": "2026-12-27",
+    "asOfAgeDays": 3,
+    "generatedAt": "2026-12-30T14:31:23.668Z",
     "history": [
+        {
+            "date": "2026-12-27",
+            "nCargo": 3,
+            "nTanker": 0,
+            "nTotal": 3
+        },
+        {
+            "date": "2026-12-26",
+            "nCargo": 2,
+            "nTanker": 0,
+            "nTotal": 2
+        },
+        {
+            "date": "2026-12-25",
+            "nCargo": 3,
+            "nTanker": 1,
+            "nTotal": 4
+        },
+        {
+            "date": "2026-12-24",
+            "nCargo": 1,
+            "nTanker": 0,
+            "nTotal": 1
+        },
+        {
+            "date": "2026-12-23",
+            "nCargo": 1,
+            "nTanker": 1,
+            "nTotal": 2
+        },
+        {
+            "date": "2026-12-22",
+            "nCargo": 2,
+            "nTanker": 0,
+            "nTotal": 2
+        },
+        {
+            "date": "2026-12-21",
+            "nCargo": 1,
+            "nTanker": 2,
+            "nTotal": 3
+        },
         {
             "date": "2026-12-20",
             "nCargo": 3,
@@ -2150,58 +2192,16 @@
             "nCargo": 31,
             "nTanker": 24,
             "nTotal": 55
-        },
-        {
-            "date": "2025-12-27",
-            "nCargo": 27,
-            "nTanker": 39,
-            "nTotal": 66
-        },
-        {
-            "date": "2025-12-26",
-            "nCargo": 26,
-            "nTanker": 36,
-            "nTotal": 62
-        },
-        {
-            "date": "2025-12-25",
-            "nCargo": 36,
-            "nTanker": 32,
-            "nTotal": 68
-        },
-        {
-            "date": "2025-12-24",
-            "nCargo": 36,
-            "nTanker": 29,
-            "nTotal": 65
-        },
-        {
-            "date": "2025-12-23",
-            "nCargo": 32,
-            "nTanker": 26,
-            "nTotal": 58
-        },
-        {
-            "date": "2025-12-22",
-            "nCargo": 20,
-            "nTanker": 26,
-            "nTotal": 46
-        },
-        {
-            "date": "2025-12-21",
-            "nCargo": 25,
-            "nTanker": 29,
-            "nTotal": 54
         }
     ],
     "historyNote": "history holds the newest daily rows only (limit max 365). The full series from 2025-02-28, including the pre-crisis baseline window, is at https://straits.live/data/transits.csv.",
     "latest": {
         "baselineMedian": 2,
-        "capacity": 352690,
-        "capacityCargo": 352690,
+        "capacity": 74276,
+        "capacityCargo": 74276,
         "capacityTanker": 0,
-        "date": "2026-12-20",
-        "ma7": 3.71,
+        "date": "2026-12-27",
+        "ma7": 2.43,
         "nCargo": 3,
         "nContainer": 0,
         "nDryBulk": 3,
@@ -2210,12 +2210,12 @@
         "nTanker": 0,
         "nTotal": 3,
         "preCrisisBaselineMedian": 85,
-        "previousDate": "2026-12-19",
-        "previousNTotal": 6,
-        "provisional": false,
+        "previousDate": "2026-12-26",
+        "previousNTotal": 2,
+        "provisional": true,
         "sourceName": "IMF PortWatch",
         "sourceUrl": "https://portwatch.imf.org/pages/chokepoint6",
-        "updatedAt": "2026-12-29T14:07:11.496Z"
+        "updatedAt": "2026-12-30T14:27:14.873Z"
     },
     "methodology": "IMF PortWatch daily vessel transit count for chokepoint6 (Strait of Hormuz), derived from global AIS via Oxford / UN Global Pulse. preCrisisBaselineMedian is the median nTotal across the final 365 pre-crisis days (2025-02-28 through 2026-02-27), a fixed date-bounded window so the sample cannot shrink over time; the stable peacetime anchor for throughput-% computation. baselineMedian is the rolling 30-day median (average of the two middle values on an even-length window); it drifts downward as a sustained closure becomes the new normal. This value is kept aligned with the same chokepoint's entry in /api/v1/chokepoints. The per-type fields nest: nTotal is nTanker plus nCargo, and nCargo is nContainer plus nDryBulk plus nGeneralCargo plus nRoro, so summing all seven fields double-counts.",
     "premium": {
